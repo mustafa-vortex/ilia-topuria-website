@@ -1,0 +1,136 @@
+* {
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1 {
+    text-align: right;
+    text-shadow: 5px 5px 10px #ffffff;
+    color: #ffffff;
+    font-size: 100px;
+    margin: 30px;
+}
+body {
+    background-color: #111111;
+    
+}
+.hout {
+    display: flex;
+    gap: 30px;
+}
+.hout a {
+    color: #E63946;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+.hero {
+    text-align: center;
+    font-size: 40px;
+    color: #808080;
+
+}
+.record .fightt {
+    font-size: 50px;
+    padding: 40px;
+    gap: 20px;
+    color: #ffffff;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    
+    gap: 30px;
+}
+.card {
+    width: 300px;
+    height: 200px;
+    display: flex;
+   flex-direction: column;
+    align-items: center;
+    background: #1b2633;
+   
+}
+.card h2 {
+    font-size: 100px;
+    color: #000000;
+}
+.card p {
+    font-size: 60px;
+    color: #E63946; 
+}
+.illiaa img {
+    width: 600px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    padding: 10px;
+    padding-top: 30px;
+   
+
+}
+.illiaa {
+    display: flex;
+    
+    align-items: center;
+    gap: 30px;
+}
+.bio-text {
+    display: flex;
+    flex-direction: column;
+     padding-top: 30px;
+}
+.bio-text h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+.bio-text p {
+    font-size: 30px;
+    line-height: 1.8;
+}
+.ACHH h2 {
+    color: #ffffff;
+    font-size: 37px;
+    padding-top: 20px;
+}
+.ACHH ul {
+    color: #E63946;
+    font-size: 25px;
+   
+}
+.GALL h2 {
+    color: #ffffff;
+    margin-top: 40px;
+    text-align: center;
+  
+
+}
+.GALL img {
+    width: 500px;
+    height: 400px;
+    object-fit: cover;
+
+    gap: 15px;
+   
+
+}
+.img1 {
+        width: 300px;
+    height: 300px;
+        display: flex;
+    justify-content: right;
+    text-align: right;
+}
+.imh2 {
+    width: 300px;
+    height: 300px;
+        display: flex;
+    justify-content: left;
+    text-align: left;
+}
+footer a {
+    color: #E63946;
+    text-decoration: none;
+    display: grid;
+    grid-template-columns: row;
+}
